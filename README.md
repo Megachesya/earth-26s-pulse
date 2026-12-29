@@ -6,6 +6,8 @@
 
 **What was known before.** Tidal modulation of ordinary microseism energy is established ([Beucler et al. 2015](https://doi.org/10.1002/2014GL062347); [Becker et al. 2020](https://doi.org/10.1029/2020JB019770); we know both from their abstracts only), and a partial lunar modulation of the 26 s signal was listed as an untested prediction (Sepehri, Zenodo, 2026). Neither the technique nor the idea is new. What is offered here is a measurement for this particular pulse. We found no earlier published measurement of it (searched 24 December 2026; two relevant works not read in full, see below).
 
+**Others have the same result.** After this repository was published we learned, on 29 December 2026, that at least three other people had recently reached the same result, also working with Claude. We have not seen their work and do not know who was first. Because the AI and probably the open data are the same, this agreement is not an independent confirmation. We make no claim of priority.
+
 Status on 29 December 2026: released here; not checked by a seismologist. It is a correlation at a known period, not a mechanism.
 
 ## Check it in five minutes
@@ -34,7 +36,7 @@ Python 3.12 or later, about five minutes. `run_all.sh` recomputes every number o
 - *The strength of the pulse varies in time with the lunar tide at Edéa and Tamanrasset*: very sure; 16 and 32 standard errors, in every decade and season.
 - *Also at other stations*: sure for M'Bour, St Helena and, for the related 28 s pulse, Dimbokro and Bogoin; weak at Tsumeb and Ascension.
 - *Why*: unknown. Water level, tidal currents and changes in the arriving swell cannot be told apart.
-- *That nobody has measured it before*: not sure. Two relevant works could not be read in full.
+- *That nobody has measured it before*: no such claim. At least three other people reached the same result with Claude at about the same time (see above), and two relevant works could not be read in full.
 
 ## Against it, and not checked
 
