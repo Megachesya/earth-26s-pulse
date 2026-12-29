@@ -1,0 +1,73 @@
+Port Sonara: 21836 hourly values, tide explains 0.965 of the variance; amplitudes, m: {'M2': 0.585, 'S2': 0.21, 'N2': 0.126, 'K2': 0.063, 'O1': 0.029, 'K1': 0.139, 'P1': 0.037, 'Q1': 0.004, 'S1': 0.005}
+
+1. M2 variation of ln(band power), peak band and control band
+  G.EDA                              37-39    hours  45966  M2 0.1261 +/- 0.0078 (16.1 sigma)  lag   95 +/- 7 min
+  G.EDA control                      41-44    hours  45966  M2 0.0152 +/- 0.0094 ( 1.6 sigma)  lag  -69 +/- 96 min
+  G.TAM                              37-39    hours 244227  M2 0.1159 +/- 0.0036 (31.8 sigma)  lag  103 +/- 4 min
+  G.TAM control                      41-44    hours 244227  M2 0.0084 +/- 0.0041 ( 2.0 sigma)  lag  -12 +/- 66 min
+  G.MBO                              37-39    hours  35913  M2 0.0719 +/- 0.0096 ( 7.5 sigma)  lag  128 +/- 15 min
+  G.MBO control                      41-44    hours  35913  M2 0.0032 +/- 0.0113 ( 0.3 sigma)  lag  175 +/- 187 min
+  II.SHEL                            37-39    hours 168033  M2 0.0462 +/- 0.0043 (10.6 sigma)  lag   85 +/- 11 min
+  II.SHEL control                    41-44    hours 168033  M2 0.0080 +/- 0.0052 ( 1.6 sigma)  lag  -89 +/- 92 min
+  II.ASCN                            37-39    hours  10604  M2 0.0515 +/- 0.0150 ( 3.4 sigma)  lag   29 +/- 39 min
+  II.ASCN control                    41-44    hours  10604  M2 0.0236 +/- 0.0163 ( 1.5 sigma)  lag  -10 +/- 96 min
+  IU.TSUM                            37-39    hours 183557  M2 0.0162 +/- 0.0058 ( 2.8 sigma)  lag    4 +/- 46 min
+  IU.TSUM control                    41-44    hours 183557  M2 0.0107 +/- 0.0053 ( 2.0 sigma)  lag  -96 +/- 68 min
+  GT.DBIC                            35-36.5  hours  29780  M2 0.0966 +/- 0.0088 (10.9 sigma)  lag   98 +/- 11 min
+  GT.DBIC control                    41-44    hours  29780  M2 0.0342 +/- 0.0117 ( 2.9 sigma)  lag   33 +/- 47 min
+  GT.BGCA                            35-36.5  hours  42252  M2 0.0524 +/- 0.0100 ( 5.2 sigma)  lag   97 +/- 24 min
+  GT.BGCA control                    41-44    hours  42252  M2 0.0108 +/- 0.0102 ( 1.1 sigma)  lag    9 +/- 129 min
+
+2. Robustness: 30-33 mHz, decades, relative power, MSKU before and after the peak faded
+  G.TAM 30-33 mHz                    30-33    hours 244227  M2 0.0428 +/- 0.0045 ( 9.6 sigma)  lag   75 +/- 14 min
+  G.EDA 30-33 mHz                    30-33    hours  45966  M2 0.0519 +/- 0.0099 ( 5.3 sigma)  lag   74 +/- 23 min
+  G.TAM 1990-1999                    37-39    hours  59778  M2 0.1335 +/- 0.0075 (17.9 sigma)  lag   99 +/- 7 min
+  G.TAM 2000-2009                    37-39    hours  71309  M2 0.1001 +/- 0.0063 (15.8 sigma)  lag  109 +/- 8 min
+  G.TAM 2010-2019                    37-39    hours  62237  M2 0.1308 +/- 0.0073 (18.0 sigma)  lag   97 +/- 6 min
+  G.TAM 2020-2026                    37-39    hours  50920  M2 0.0999 +/- 0.0077 (12.9 sigma)  lag  108 +/- 10 min
+  G.MBO relative                     37-39    hours  35913  M2 0.0677 +/- 0.0052 (12.9 sigma)  lag  109 +/- 8 min
+  II.SHEL relative                   37-39    hours 168033  M2 0.0396 +/- 0.0021 (18.7 sigma)  lag  109 +/- 6 min
+  II.ASCN relative                   37-39    hours  10604  M2 0.0339 +/- 0.0067 ( 5.1 sigma)  lag   72 +/- 19 min
+  IU.TSUM relative                   37-39    hours 183557  M2 0.0073 +/- 0.0020 ( 3.7 sigma)  lag  111 +/- 34 min
+  IU.MSKU 1999-2002                  37-39    hours   6188  M2 0.1004 +/- 0.0153 ( 6.6 sigma)  lag   82 +/- 18 min
+  IU.MSKU 2003-2010                  37-39    hours  18040  M2 0.0134 +/- 0.0053 ( 2.5 sigma)  lag  -52 +/- 49 min
+
+3. 'Empty' periods near 12.42 h that carry no major constituent
+  G.TAM: 237 periods, mean 0.0046, largest 0.0114
+  G.EDA: 237 periods, mean 0.0096, largest 0.0268
+
+4. Response per metre of tide
+  G.TAM M2 0.198 +/- 0.006 per m, lag 103 +/- 4 min; S2 0.124 +/- 0.017 per m, lag 73 +/- 16 min; N2 0.154 +/- 0.029 per m, lag 140 +/- 22 min; K2 0.149 +/- 0.057 per m, lag 107 +/- 46 min
+  G.EDA M2 0.216 +/- 0.014 per m, lag 95 +/- 8 min; S2 0.174 +/- 0.033 per m, lag 113 +/- 22 min; N2 0.174 +/- 0.065 per m, lag 119 +/- 53 min; K2 0.288 +/- 0.107 per m, lag 134 +/- 48 min
+  GT.DBIC M2 0.165 +/- 0.015 per m, lag 98 +/- 11 min; S2 0.156 +/- 0.037 per m, lag 82 +/- 29 min; N2 0.163 +/- 0.069 per m, lag 94 +/- 58 min; K2 0.100 +/- 0.123 per m, lag 250 +/- 143 min
+
+5. Power 95 min after every high water against 95 min after every low water
+  G.EDA    37-39    x1.277 [1.222; 1.334]  n=3669/3671  stronger after high water in 61.7% of tides; DJF MAM JJA SON 1.24 1.20 1.37 1.29
+  G.TAM    37-39    x1.261 [1.238; 1.286]  n=19646/19648  stronger after high water in 60.4% of tides; DJF MAM JJA SON 1.19 1.29 1.32 1.24
+  G.MBO    37-39    x1.092 [1.030; 1.154]  n=2887/2910  stronger after high water in 53.3% of tides; DJF MAM JJA SON 0.98 1.12 1.14 1.14
+  II.SHEL  37-39    x1.098 [1.072; 1.128]  n=13599/13501  stronger after high water in 54.2% of tides; DJF MAM JJA SON 1.07 1.14 1.08 1.11
+  II.ASCN  37-39    x1.134 [1.035; 1.245]  n=850/851  stronger after high water in 55.4% of tides; DJF MAM JJA SON 1.05 1.11 1.07 1.32
+  IU.TSUM  37-39    x1.042 [1.008; 1.076]  n=14780/14762  stronger after high water in 51.6% of tides; DJF MAM JJA SON 1.04 1.07 1.03 1.03
+  GT.DBIC  35-36.5  x1.277 [1.213; 1.347]  n=2391/2406  stronger after high water in 60.3% of tides; DJF MAM JJA SON 1.33 1.42 1.11 1.27
+  GT.BGCA  35-36.5  x1.147 [1.092; 1.208]  n=3409/3431  stronger after high water in 55.8% of tides; DJF MAM JJA SON 1.13 1.17 1.12 1.15
+  G.TAM    41-44    x1.024 [1.001; 1.048]  n=19646/19648  stronger after high water in 51.0% of tides; DJF MAM JJA SON 1.02 1.05 1.02 1.01
+  G.EDA    41-44    x1.020 [0.966; 1.085]  n=3669/3671  stronger after high water in 51.2% of tides; DJF MAM JJA SON 1.07 1.01 1.08 0.93
+
+6. Folding on hours from M2 high water (figure 1)
+  G.EDA    37-39    % of mean: [ -7.5  -9.9 -11.3  -8.7  -0.5   8.6  10.8  13.6  11.5   6.3  -1.8  -6.4]
+  G.TAM    37-39    % of mean: [-9.4 -8.8 -8.3 -6.9 -2.4  4.1  9.9 13.5 12.3  7.4 -0.7 -6.5]
+  GT.DBIC  35-36.5  % of mean: [-7.3 -8.1 -6.  -5.2  0.2  0.2  8.9 12.5  9.5  8.4 -2.5 -7.5]
+  G.MBO    37-39    % of mean: [-2.7 -6.1 -5.8 -5.4 -2.   0.2  5.8  8.5  7.   6.  -0.6 -3.3]
+  G.TAM    41-44    % of mean: [-0.9 -0.3  0.7 -0.3  0.8  0.2  0.8  1.3  0.4 -0.4 -1.4 -0.9]
+
+7. Height of the 26 s peak over the neighbouring bands, yearly medians (is the peak present at all?)
+  IU.MSKU: 1999:1.69 2000:1.58 2002:1.07 2003:1.14 2006:0.94 2007:0.95 2008:0.98 2009:0.96 2010:0.97
+  G.EDA: 2019:1.67 2020:1.73 2021:1.80 2022:1.69 2023:2.14 2024:2.13 2025:1.84 2026:1.72
+  G.TAM: 1990:1.54 1991:1.44 1992:1.81 1993:1.51 1994:1.38 1995:1.37 1996:1.49 1997:1.37 1998:1.50 1999:1.53 2000:1.62 2001:1.67 2002:1.59 2003:1.73 2004:1.85 2005:1.49 2006:1.45 2007:1.47 2008:1.54 2009:1.57 2010:1.43 2011:1.27 2012:1.36 2013:1.46 2014:1.26 2015:1.46 2016:1.45 2017:1.55 2018:1.44 2019:1.46 2020:1.38 2021:1.48 2022:1.38 2023:1.58 2024:1.74 2025:1.42 2026:1.46
+G.TAM: largest amplitude 0.133 at 37.75 mHz
+G.EDA: largest amplitude 0.144 at 38.25 mHz
+GT.DBIC: largest amplitude 0.110 at 35.75 mHz
+figures written
+G.EDA 2023-07: 705 hours computed, 705 in the stored file, largest difference in ln power 0.0000
+G.TAM 2010-01: 741 hours computed, 741 in the stored file, largest difference in ln power 0.0000
+DONE: compare with expected_output.txt

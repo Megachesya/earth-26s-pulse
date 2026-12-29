@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+title: "Tidal modulation of the 26 s microseism from the Gulf of Guinea: data and code"
+type: dataset
+authors:
+  - name: "Megachesya"
+    affiliation: "Independent researcher"
+repository-code: "https://github.com/Megachesya/earth-26s-pulse"
+url: "https://github.com/Megachesya/earth-26s-pulse"
+version: "1.0 (not peer reviewed)"
+date-released: "2026-12-29"
+license: CC-BY-4.0
+keywords:
+  - "microseism"
+  - "26 s"
+  - "Gulf of Guinea"
+  - "ocean tide"
+  - "seismology"
+abstract: "Data, programs and documentation. Prepared with Claude (Anthropic); the author named above set the task and is responsible for publication. Licences of single parts: LICENSE.md."

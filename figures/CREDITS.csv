@@ -1,0 +1,3 @@
+file,shows,source,licence,changes
+fig1_high_water.png / .pdf,band power against hours from high water,own figure from data/results_fold.csv,CC BY 4.0,
+fig2_frequency.png / .pdf,amplitude of the tidal variation by frequency,own figure from data/results_profile.csv,CC BY 4.0,

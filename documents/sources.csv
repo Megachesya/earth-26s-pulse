@@ -1,0 +1,17 @@
+what,link,accessed,licence,used_for
+"GEOSCOPE network (G): EDA, TAM, MBO",https://doi.org/10.18715/GEOSCOPE.G,2026-12-23,open data; cite the network,LHZ records
+Global Telemetered Seismograph Network (GT): DBIC BGCA,https://doi.org/10.7914/SN/GT,2026-12-23,open data; cite the network,LHZ records
+IRIS/IDA network (II): SHEL ASCN,https://doi.org/10.7914/SN/II,2026-12-23,open data; cite the network,LHZ records
+IRIS/USGS network (IU): TSUM MSKU,https://doi.org/10.7914/SN/IU,2026-12-23,open data; cite the network,LHZ records
+EarthScope FDSN web service,https://service.iris.edu/fdsnws/dataselect/1/,2026-12-23,,download of the records
+"Tide gauge Port Sonara, UHSLC station 816, hourly research-quality data",https://uhslc.soest.hawaii.edu/,2026-12-23,open data; cite UHSLC,sea level
+"Oliver 1962, BSSA 52, 507-517",https://epsc.wustl.edu/~ggeuler/reading/cam_noise_biblio/oliver_1962-bssa-a_worldwide_storm_of_microseisms_with_periods_of_about_27_seconds.pdf,2026-12-24,not included,background
+"Holcomb 1998, BSSA 88, 744-757",https://epsc.wustl.edu/~ggeuler/reading/cam_noise_biblio/holcomb_1998-bssa-spectral_structure_in_the_earths_microseismic_background_between_20_and_40_seconds.pdf,2026-12-24,not included,background
+"Shapiro et al. 2006, GRL 33, L18310",https://doi.org/10.1029/2006GL027010,2026-12-24,not included,location of the source
+"Bruland and Hadziioannou 2023, Commun. Earth Environ. 4, 176",https://doi.org/10.1038/s43247-023-00837-y,2026-12-24,not included,background; no tide in the text
+"Poli et al. 2026, Nature Communications 17, 4234",https://doi.org/10.1038/s41467-026-71541-6,2026-12-24,not included,swell and bursts; reply to reviewer on coastal waves
+"Beucler et al. 2015, GRL 42, 316-322",https://doi.org/10.1002/2014GL062347,2026-12-25,not included,tidal modulation of microseisms (abstract only)
+"Becker et al. 2020, JGR Solid Earth 125, e2020JB019770",https://doi.org/10.1029/2020JB019770,2026-12-25,not included,tidal modulation of microseisms (abstract only)
+"Sepehri 2026, Zenodo",https://doi.org/10.5281/zenodo.19542082,2026-12-24,not included,lunar modulation as an untested prediction
+"Chen, Xie and Ni 2022, EPSL",https://doi.org/10.1016/j.epsl.2021.117334,not accessible in full,not included,possible earlier result
+"N. Padovani, thesis, University of Padova 2024/25",,not accessible in full,not included,possible earlier result
